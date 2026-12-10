@@ -1,0 +1,38 @@
+# إستديو الفريق للبناء وتولي الملكية: تطبيق واحد لجهة واحدة
+
+> يأخذ الفريق مشكلة واحدة يملكها راعٍ إلى مساعد يعمل ضمن قواعد بيانات معتمدة، ويختبره بأسئلة يكتبها المستخدمون، ويجرّبه أسبوعًا تحت المراقبة، ثم يسلّمه إلى مالك باسمه. مقرر من أكاديمية سدايا، الرمز USE-FLU-302، الإصدار 2027.1.0، بالعربية.
+
+كل شريحة عنوان مثل "#### [day1#slide-id] العنوان": استشهد بالشرائح بهذا المعرّف، وكل استشهاد رابط (slides/day1.html#slide-id). هذه الملفات هي ما يراه المشارك: لا ملاحظات المدرّب فيها ولا مفاتيح الإجابة.
+
+## المقرر
+
+- [صفحة المقرر](https://sdaiaacademy.github.io/use-flu-302/index.md): نظرة عامة ونواتج التعلم والجدول والمختبرات؛ الصفحة نفسها https://sdaiaacademy.github.io/use-flu-302/index.html
+- [المقرر كاملًا](https://sdaiaacademy.github.io/use-flu-302/llms-full.txt): كل وحدة وجلسة وشريحة في ملف واحد، نحو 16,805 من الوحدات النصية
+- [أسئلة التدريب](https://sdaiaacademy.github.io/use-flu-302/practice.html): أسئلة تختبر بها نفسك، مع تعليل بعد كل إجابة
+
+## الشرائح
+
+- [الانطلاقة: المشكلة وقواعد البيانات](https://sdaiaacademy.github.io/use-flu-302/slides/kickoff.md): الأسبوع 1: موجز الإستديو، وبيان المشكلة، وسجل استخدام البيانات؛ الجلسات: صياغة المشكلة، قواعد استخدام البيانات؛ الصفحة: https://sdaiaacademy.github.io/use-flu-302/slides/kickoff.html؛ نحو 5,027 من الوحدات النصية
+- [المراجعة 1: البيان والسجل قبل البناء](https://sdaiaacademy.github.io/use-flu-302/slides/r1.md): نهاية الأسبوع 1: يعتمد الراعي البيان ويوافق مالك البيانات على السجل، ثم البناء على منصة؛ الجلسات: البناء على منصة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-302/slides/r1.html؛ نحو 2,952 من الوحدات النصية
+- [المراجعة 2: البناء أمام أسئلة الفحص](https://sdaiaacademy.github.io/use-flu-302/slides/r2.md): نهاية الأسبوع 2: يعمل التطبيق ضمن السجل، ثم الاختبار بأسئلة يكتبها المستخدمون؛ الجلسات: الاختبار بأسئلة المستخدمين؛ الصفحة: https://sdaiaacademy.github.io/use-flu-302/slides/r2.html؛ نحو 2,647 من الوحدات النصية
+- [المراجعة 3: تقرير الاختبار وقرار التجربة](https://sdaiaacademy.github.io/use-flu-302/slides/r3.md): نهاية الأسبوع 3: جولتا الاختبار وقرار البدء، ثم تجربة المراقبة وسجلاتها؛ الجلسات: تجربة المراقبة وسجلات الاستخدام؛ الصفحة: https://sdaiaacademy.github.io/use-flu-302/slides/r3.html؛ نحو 2,330 من الوحدات النصية
+- [المراجعة 4: قرار التجربة والملكية](https://sdaiaacademy.github.io/use-flu-302/slides/r4.md): نهاية الأسبوع 4: تقرير التجربة وقرارها، ثم إجراء الدعم وشرط السحب من الخدمة والتسليم؛ الجلسات: الملكية والتسليم؛ الصفحة: https://sdaiaacademy.github.io/use-flu-302/slides/r4.html؛ نحو 2,016 من الوحدات النصية
+- [المناقشة الختامية: المناقشة أمام الراعي والمهندس المرشد](https://sdaiaacademy.github.io/use-flu-302/slides/capstone.md): بعد المراجعة 4: عرض الفريق 15 دقيقة، ثم 25 دقيقة من الأسئلة، فيها سؤال فردي لكل عضو؛ الصفحة: https://sdaiaacademy.github.io/use-flu-302/slides/capstone.html؛ نحو 1,191 من الوحدات النصية
+
+## المختبرات
+
+- [المختبر 1.1: بيان مشكلة يعتمده الراعي](https://sdaiaacademy.github.io/use-flu-302/labs/W1_1_statement.md): الانطلاقة، الجلسة 1، 96 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-302/labs/W1_1_statement.html
+- [المختبر 1.2: سجل استخدام البيانات](https://sdaiaacademy.github.io/use-flu-302/labs/W1_2_data_record.md): الانطلاقة، الجلسة 2، 96 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-302/labs/W1_2_data_record.html
+- [المختبر 2.1: دورة بناء مع مراجعة المرشد](https://sdaiaacademy.github.io/use-flu-302/labs/W2_1_build_sprint.md): المراجعة 1، الجلسة 1، 96 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-302/labs/W2_1_build_sprint.html
+- [المختبر 3.1: جولتا اختبار على أسئلة المستخدمين](https://sdaiaacademy.github.io/use-flu-302/labs/W3_1_test_rounds.md): المراجعة 2، الجلسة 1، 96 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-302/labs/W3_1_test_rounds.html
+- [المختبر 4.1: تقييم تجربة الأسبوع](https://sdaiaacademy.github.io/use-flu-302/labs/W4_1_trial.md): المراجعة 3، الجلسة 1، 96 دقيقة؛ الصفحة: https://sdaiaacademy.github.io/use-flu-302/labs/W4_1_trial.html
+
+## ملفات السياق
+
+- [context/course.md](https://sdaiaacademy.github.io/use-flu-302/context/course.md): المقرر كاملًا، لمساعد يقبل ملفًا مرفقًا، نحو 16,805 من الوحدات النصية
+- [context/kickoff.md](https://sdaiaacademy.github.io/use-flu-302/context/kickoff.md): الانطلاقة، نحو 5,027 من الوحدات النصية
+- [context/r1.md](https://sdaiaacademy.github.io/use-flu-302/context/r1.md): المراجعة 1، نحو 2,952 من الوحدات النصية
+- [context/r2.md](https://sdaiaacademy.github.io/use-flu-302/context/r2.md): المراجعة 2، نحو 2,647 من الوحدات النصية
+- [context/r3.md](https://sdaiaacademy.github.io/use-flu-302/context/r3.md): المراجعة 3، نحو 2,330 من الوحدات النصية
+- [context/r4.md](https://sdaiaacademy.github.io/use-flu-302/context/r4.md): المراجعة 4، نحو 2,016 من الوحدات النصية
+- [context/capstone.md](https://sdaiaacademy.github.io/use-flu-302/context/capstone.md): المناقشة الختامية، نحو 1,191 من الوحدات النصية
